@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·社会组织招采天眼"
+display_name_en: "Social Organization Procurement Radar"
+short_description: "筛选政府购买社会服务与社会组织自采，区分招标、资助和项目征集"
+description: "双向筛选社会组织相关采购：一类是政府部门/事业单位采购社会工作、社区治理、养老助残、儿童关爱等服务，社会组织可能作为承接主体；另一类是社会组织自身发布的货物或服务采购。默认近30天先看首页，识别采购主体与承接对象，不把公益募捐、项目资助或关键词命中直接等同于招标商机。"
+default_prompt: "使用 $social-organization-procurement-radar 检索政府购买社会组织服务和社会组织自采公告，默认近30天先看首页，区分采购、资助与项目征集，提取主体条件、服务范围、资金口径、节点和原文链接；未知资格与属地规则标待核验。"
+examples_zh:
+  - "查全国近30天政府购买社会组织或社会工作服务项目，先看首页，提取承接主体条件、服务范围、预算、期限和原文链接。"
+  - "筛选广东社区治理、养老助残和儿童服务采购，区分政府采购、项目资助与社会组织自采，并标注资格与属地规则待核验项。"
+  - "把这批社会组织相关公告按服务承接、社会组织自采、项目资助/公益活动分类，说明纳入或排除依据及可由我方承接的证据缺口。"
+examples_en:
+  - "Find government tenders for social organizations or social-work services nationwide from the past 30 days, showing provider eligibility, scope, budget, term, and source links."
+  - "Screen Guangdong notices for community development, elder and disability support, and children’s services; distinguish government procurement, grants, and purchases by social organizations, flagging local eligibility rules to verify."
+  - "Classify these notices into service contracts, purchases issued by social organizations, and grants or public-benefit activities, explaining inclusion decisions and evidence gaps for our eligibility."
+interface:
+  display_name: "保标·社会组织招采天眼"
+  short_description: "筛选政府购买社会服务与社会组织自采，区分招标、资助和项目征集"
+  default_prompt: "使用 $social-organization-procurement-radar 检索政府购买社会组织服务和社会组织自采公告，默认近30天先看首页，区分采购、资助与项目征集，提取主体条件、服务范围、资金口径、节点和原文链接；未知资格与属地规则标待核验。"
